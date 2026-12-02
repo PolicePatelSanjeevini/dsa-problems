@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0011-container-with-most-water) |
 | [0643-maximum-average-subarray-i](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 ## Sliding Window
@@ -14,9 +15,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0125-valid-palindrome) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0125-valid-palindrome) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
