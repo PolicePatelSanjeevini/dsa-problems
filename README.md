@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0344-reverse-string) |
+| [0434-number-of-segments-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0434-number-of-segments-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Greedy
