@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0014-longest-common-prefix) |
 | [0058-length-of-last-word](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0344-reverse-string) |
@@ -48,4 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0015-3sum) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
