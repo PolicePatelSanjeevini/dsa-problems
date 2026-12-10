@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0041-first-missing-positive](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0041-first-missing-positive](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
