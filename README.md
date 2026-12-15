@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0074-search-a-2d-matrix) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0074-search-a-2d-matrix) |
 ## Stack
 |  |
