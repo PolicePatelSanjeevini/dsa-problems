@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0434-number-of-segments-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0434-number-of-segments-in-a-string) |
+| [0796-rotate-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0796-rotate-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Greedy
@@ -160,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
