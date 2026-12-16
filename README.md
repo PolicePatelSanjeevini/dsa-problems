@@ -147,10 +147,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
+| [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
+| [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -168,4 +170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0796-rotate-string) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
