@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0704-binary-search) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0434-number-of-segments-in-a-string) |
 | [0796-rotate-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0796-rotate-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Greedy
 |  |
