@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0704-binary-search) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 ## Sliding Window
 |  |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Linked List
 |  |
 | ------- |
