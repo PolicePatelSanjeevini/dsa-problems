@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2090-k-radius-subarray-averages](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2090-k-radius-subarray-averages) |
+| [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
+| [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 ## Trie
 |  |
 | ------- |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
+| [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Prefix Sum
@@ -195,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+| [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
 |  |
@@ -203,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Bit Manipulation
 |  |
