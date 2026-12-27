@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -156,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+| [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
