@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2090-k-radius-subarray-averages](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2090-k-radius-subarray-averages) |
 | [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
+| [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Sliding Window
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
+| [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -187,8 +189,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+| [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+## Enumeration
+|  |
+| ------- |
+| [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 <!---LeetCode Topics End-->
