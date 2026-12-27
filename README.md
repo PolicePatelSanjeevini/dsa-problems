@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0050-powx-n) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
+| [0326-power-of-three](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0050-powx-n) |
+| [0326-power-of-three](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Memoization
