@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0303-range-sum-query-immutable) |
+| [0414-third-maximum-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0414-third-maximum-number) |
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0643-maximum-average-subarray-i) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
+| [0414-third-maximum-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0414-third-maximum-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 ## Trie
 |  |
