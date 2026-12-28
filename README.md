@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
+| [2413-smallest-even-multiple](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2413-smallest-even-multiple) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
@@ -232,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0374-guess-number-higher-or-lower) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
