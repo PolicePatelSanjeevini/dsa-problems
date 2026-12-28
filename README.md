@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0151-reverse-words-in-a-string) |
+| [0290-word-pattern](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0434-number-of-segments-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0434-number-of-segments-in-a-string) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0202-happy-number) |
+| [0290-word-pattern](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
