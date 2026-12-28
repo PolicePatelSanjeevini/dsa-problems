@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0074-search-a-2d-matrix) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
 |  |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0342-power-of-four) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
