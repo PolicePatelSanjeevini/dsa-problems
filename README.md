@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2235-add-two-integers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2469-convert-the-temperature) |
