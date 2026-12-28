@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 | [2413-smallest-even-multiple](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2413-smallest-even-multiple) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
