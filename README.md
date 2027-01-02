@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1796-second-largest-digit-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2129-capitalize-the-title](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2129-capitalize-the-title) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Greedy
