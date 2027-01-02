@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2154-keep-multiplying-found-values-by-two) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0509-fibonacci-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [2180-count-integers-with-even-digit-sum](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2235-add-two-integers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2469-convert-the-temperature) |
