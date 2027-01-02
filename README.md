@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2090-k-radius-subarray-averages](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2090-k-radius-subarray-averages) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [2104-sum-of-subarray-ranges](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2104-sum-of-subarray-ranges) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Sliding Window
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0049-group-anagrams) |
 | [0414-third-maximum-number](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0414-third-maximum-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2154-keep-multiplying-found-values-by-two) |
 ## Trie
 |  |
 | ------- |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
 | [1796-second-largest-digit-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
 ## Prefix Sum
@@ -155,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2154-keep-multiplying-found-values-by-two](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
