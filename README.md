@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0434-number-of-segments-in-a-string) |
 | [0796-rotate-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0796-rotate-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [3894-traffic-signal-color](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3894-traffic-signal-color) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0525-contiguous-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2094-finding-3-digit-even-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/PolicePatelSanjeevini/dsa-problems/tree/master/3483-unique-3-digit-even-numbers) |
